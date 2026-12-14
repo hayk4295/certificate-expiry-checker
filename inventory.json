@@ -1,0 +1,5 @@
+{
+  "certificates": [
+    {"name": "local-demo", "path": "demo-certificate.pem"}
+  ]
+}
